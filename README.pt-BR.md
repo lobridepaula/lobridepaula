@@ -4,9 +4,9 @@
 
 # Lobri de Paula
 
-**Bid Manager na Thales | Engenheiro de Produção e Supply Chain | Gestão de Projetos**
+**Engenharia · Gestão · Tecnologia aplicada**
 
-[Perfil profissional](#perfil-profissional) · [Competências](#competências-centrais) · [Tecnologias](#ferramentas-e-tecnologias) · [Portfólio](#projetos-pessoais-selecionados) · [Contato](#contato)
+[Perfil profissional](#perfil-profissional) · [Competências](#competências-centrais) · [Tecnologias](#ferramentas-e-tecnologias) · [Portfólio](#projetos-pessoais-selecionados) · [Abordagem](#princípios-de-trabalho) · [Contato](#contato)
 
 ## Perfil profissional
 
@@ -33,6 +33,21 @@ Planejamento, coordenação, análise de riscos, mapeamento de processos, acompa
 ### Dados, análise e automação
 
 Engenharia de planilhas, preparação de dados, relatórios, inteligência de negócios, modelagem de processos e programação. Aplico essas disciplinas em fluxos analíticos e experimentos técnicos pessoais.
+
+### Integração de disciplinas
+
+Mapa conceitual de como reúno engenharia, gestão e tecnologia na tomada de decisões. Representa meu foco profissional, não um processo interno da Thales.
+
+```mermaid
+flowchart TD
+    A["Requisitos técnicos e de negócio"] --> B["Engenharia e Supply Chain"]
+    A --> C["Gestão de propostas e projetos"]
+    B --> D["Análise de dados e riscos"]
+    C --> D
+    D --> E["Apoio integrado à decisão"]
+```
+
+Engenharia e gestão oferecem perspectivas complementares, integradas por meio da análise de dados e riscos para apoiar decisões.
 
 ## Ferramentas e tecnologias
 
@@ -90,6 +105,22 @@ Ensino de jovens aprendizes em logística e cadeia de suprimentos, saúde, segur
 ## Princípios de trabalho
 
 Valorizo a resolução prática de problemas, decisões baseadas em evidências, simplicidade, melhoria contínua e documentação clara. Priorizo resultados mensuráveis em vez de complexidade desnecessária de processos e considero o tratamento responsável de informações essencial em atividades técnicas e profissionais.
+
+### Do problema à solução verificada
+
+Ciclo iterativo ilustrativo para projetos pessoais de tecnologia, baseado nos meus princípios de trabalho.
+
+```mermaid
+flowchart TD
+    A["Definir o problema"] --> B["Analisar dados e restrições"]
+    B --> C["Modelar uma solução"]
+    C --> D["Implementar ou automatizar"]
+    D --> E{"Resultado verificado?"}
+    E -->|Sim| F["Documentar e melhorar"]
+    E -->|Não| B
+```
+
+Definir, analisar, modelar, implementar e validar. Se o resultado não estiver verificado, retornar à análise; caso contrário, documentar e continuar melhorando.
 
 ## Contato
 

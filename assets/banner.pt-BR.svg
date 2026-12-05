@@ -1,1 +1,33 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="292" viewBox="0 0 900 292" role="img" aria-labelledby="title"><title id="title">Lobri de Paula — Engenheiro de Produção e Bid Manager</title><rect x="2" y="2" width="896" height="288" rx="16" fill="#101c28" stroke="#39586c" stroke-width="2"/><path d="M34 30H866M34 254H866" stroke="#39586c"/><path d="M34 30H200" stroke="#71d4df" stroke-width="3"/><g font-family="Arial,sans-serif"><text x="36" y="62" fill="#82cbd4" font-size="17" letter-spacing="2">PORTFÓLIO PROFISSIONAL</text><text x="32" y="123" fill="#edf6ff" font-size="55" font-weight="700">Lobri de Paula</text><text x="36" y="161" fill="#b5d3e2" font-size="26">Engenheiro de Produção | Bid Manager</text><text x="36" y="195" fill="#b5d3e2" font-size="24">Defesa e Aeroespacial | Thales</text><text x="36" y="228" fill="#82cbd4" font-size="20">Supply Chain · Project Management</text><text x="36" y="276" fill="#82cbd4" font-size="13" letter-spacing="1.7">ENGENHARIA / GESTÃO / TECNOLOGIA</text></g><g transform="translate(753 142)" fill="none" stroke="#456779"><circle r="91"/><circle r="63"/><circle r="35"/><path d="M-99 0H99M0 -99V99"/><path d="M0 0L64 -64A91 91 0 0 1 91 0Z" fill="#62d3dc" fill-opacity=".14" stroke="none"/><path d="M0 0L64 -64" stroke="#62d3dc" stroke-width="2"/><circle cx="46" cy="-46" r="3" fill="#82cbd4"/></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="560" viewBox="0 0 900 560" role="img" aria-labelledby="title desc">
+<title id="title">Lobri de Paula — Engenheiro de Produção, Bid Manager | Thales</title><desc id="desc">Portfólio profissional em engenharia, gestão e tecnologia, com composição inspirada em sistemas de vigilância.</desc>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#172d3d"/><stop offset=".55" stop-color="#101d2b"/><stop offset="1" stop-color="#09121c"/></linearGradient>
+<radialGradient id="glow"><stop stop-color="#247d8b" stop-opacity=".26"/><stop offset="1" stop-color="#247d8b" stop-opacity="0"/></radialGradient>
+<pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#6b9eb0" stroke-opacity=".11" stroke-width="1"/></pattern>
+<linearGradient id="sweep" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#63e2e2" stop-opacity=".04"/><stop offset="1" stop-color="#63e2e2" stop-opacity=".25"/></linearGradient>
+</defs>
+<rect x="2" y="2" width="896" height="556" rx="22" fill="url(#bg)" stroke="#456478" stroke-width="2"/>
+<rect x="18" y="18" width="864" height="524" rx="10" fill="url(#grid)"/>
+<circle cx="720" cy="226" r="205" fill="url(#glow)"/>
+<g fill="none" stroke="#6bd7de" stroke-width="2"><path d="M22 72V22H72M828 22H878V72M22 488V538H72M828 538H878V488"/><path d="M34 91H866" stroke="#38566a" stroke-width="1"/><path d="M34 91H235" stroke-width="3"/></g>
+<g font-family="Arial,sans-serif">
+<text x="36" y="58" fill="#8ddce1" font-size="20" letter-spacing="3" font-weight="600">PORTFÓLIO PROFISSIONAL</text>
+<text x="864" y="58" text-anchor="end" fill="#94afc1" font-size="17" letter-spacing="1.5">PERFIL / BRASIL</text>
+<text x="32" y="167" font-size="68" font-weight="700" fill="#f3f9ff">Lobri de Paula</text>
+<text x="36" y="218" font-size="32" font-weight="600" fill="#d9eaf4">Engenheiro de Produção</text>
+<text x="36" y="259" font-size="29" fill="#b6d1df">Bid Manager | Thales</text>
+<text x="36" y="299" font-size="26" fill="#8ddce1">Defesa e Aeroespacial</text>
+<text x="36" y="360" font-size="17" font-weight="600" letter-spacing="2.5" fill="#8ddce1">ÁREAS DE ATUAÇÃO</text>
+</g>
+<g transform="translate(735 220)">
+<circle r="117" fill="#091722" fill-opacity=".55" stroke="#385c71" stroke-width="1.5"/>
+<g stroke="#527b8c" stroke-opacity=".8" fill="none"><circle r="93"/><circle r="69"/><circle r="45"/><circle r="21"/><path d="M-117 0H117M0 -117V117M-83 -83L83 83M-83 83L83 -83" stroke-opacity=".45"/><path d="M-132 0H-122M122 0H132M0 -132V-122M0 122V132" stroke-width="2"/></g>
+<path d="M0 0L83 -83A117 117 0 0 1 117 0Z" fill="url(#sweep)"/>
+<path d="M0 0L83 -83" stroke="#91f0ec" stroke-width="2.2"/><circle cx="59" cy="-59" r="5" fill="#b7fff0"/><circle cx="-43" cy="36" r="3" fill="#7cb9c8"/>
+<g stroke="#5d8293" fill="none" stroke-width="1.4"><path d="M-101 -99h-25v25M101 99h25V74"/></g>
+</g>
+<g transform="translate(34 382)"><rect width="268" height="112" rx="12" fill="#102331" stroke="#3a5b6e"/><path d="M0 12V100" stroke="#70d9df" stroke-width="3"/><g transform="translate(16 18) scale(.8)" stroke="#83dce1" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M3 28V8L20 1 37 8V28L20 37Z M3 8L20 17 37 8M20 17V37"/></g><text x="57" y="43" font-family="Arial,sans-serif" font-size="21" font-weight="700" fill="#e9f5ff">ENGENHARIA</text><text x="16" y="81" font-family="Arial,sans-serif" font-size="20" fill="#bdd3df">Supply Chain e compras</text></g>
+<g transform="translate(316 382)"><rect width="268" height="112" rx="12" fill="#102331" stroke="#3a5b6e"/><path d="M0 12V100" stroke="#70d9df" stroke-width="3"/><g transform="translate(16 18) scale(.8)" stroke="#83dce1" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="6" width="32" height="29" rx="3"/><path d="M13 6V1H27V6M11 16H29M11 23H29M11 30H23"/></g><text x="57" y="43" font-family="Arial,sans-serif" font-size="21" font-weight="700" fill="#e9f5ff">GESTÃO</text><text x="16" y="81" font-family="Arial,sans-serif" font-size="20" fill="#bdd3df">Propostas e projetos</text></g>
+<g transform="translate(598 382)"><rect width="268" height="112" rx="12" fill="#102331" stroke="#3a5b6e"/><path d="M0 12V100" stroke="#70d9df" stroke-width="3"/><g transform="translate(16 18) scale(.8)" stroke="#83dce1" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M2 27L12 17 21 23 37 5M27 5H37V15M2 37H37"/></g><text x="57" y="43" font-family="Arial,sans-serif" font-size="21" font-weight="700" fill="#e9f5ff">TECNOLOGIA</text><text x="16" y="81" font-family="Arial,sans-serif" font-size="20" fill="#bdd3df">Dados e automação</text></g>
+<path d="M34 514H866" stroke="#38566a"/><text x="36" y="538" font-family="Arial,sans-serif" font-size="15" letter-spacing="2" fill="#8ddce1">ESTRATÉGIA • SISTEMAS • INTELIGÊNCIA</text>
+</svg>

@@ -4,9 +4,9 @@
 
 # Lobri de Paula
 
-**Bid Manager at Thales | Production & Supply Chain Engineer | Project Management**
+**Engineering · Management · Applied technology**
 
-[Professional profile](#professional-profile) · [Expertise](#core-expertise) · [Technology](#technology-toolkit) · [Portfolio](#selected-personal-projects) · [Contact](#connect)
+[Professional profile](#professional-profile) · [Expertise](#core-expertise) · [Technology](#technology-toolkit) · [Portfolio](#selected-personal-projects) · [Approach](#working-principles) · [Contact](#connect)
 
 ## Professional profile
 
@@ -33,6 +33,21 @@ Project planning, coordination, risk assessment, process mapping, performance mo
 ### Data, analytics & automation
 
 Spreadsheet engineering, data preparation, reporting, business intelligence, process modeling and programming. I apply these disciplines to analytical workflows and personal technical experiments.
+
+### Connecting disciplines
+
+A conceptual map of how I bring engineering, management and technology together in decision-making. It describes my professional focus, not an internal Thales process.
+
+```mermaid
+flowchart TD
+    A["Technical and business requirements"] --> B["Engineering and supply chain"]
+    A --> C["Bid and project management"]
+    B --> D["Data analysis and risk assessment"]
+    C --> D
+    D --> E["Integrated decision support"]
+```
+
+Engineering and management provide complementary perspectives, brought together through analysis and risk assessment to support decisions.
 
 ## Technology toolkit
 
@@ -90,6 +105,22 @@ Teaching young apprentices in logistics and supply chain, health, safety, enviro
 ## Working principles
 
 I value practical problem-solving, evidence-based decisions, simplicity, continuous improvement, and clear documentation. I favor measurable outcomes over unnecessary process complexity and consider responsible information handling essential in technical and professional work.
+
+### From a problem to a verified solution
+
+An illustrative iteration cycle for personal technology projects, based on my working principles.
+
+```mermaid
+flowchart TD
+    A["Define the problem"] --> B["Analyze data and constraints"]
+    B --> C["Model a solution"]
+    C --> D["Implement or automate"]
+    D --> E{"Outcome verified?"}
+    E -->|Yes| F["Document and improve"]
+    E -->|No| B
+```
+
+Define, analyze, model, implement and validate. If the outcome is not verified, return to analysis; otherwise, document the result and continue improving.
 
 ## Connect
 
