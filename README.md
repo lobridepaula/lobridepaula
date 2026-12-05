@@ -1,12 +1,12 @@
 <p align="center"><strong>EN · English</strong> | <a href="README.pt-BR.md">PT · Português</a> · <a href="https://www.linkedin.com/in/lucas-lobrigato-a27896127/">LinkedIn</a></p>
 
-![Lucas Lobrigato — Production Engineer, Bid Manager, Defense and Aerospace](assets/banner.svg)
+![Lobri de Paula — Production Engineer, Bid Manager, Defense and Aerospace](assets/banner.svg)
 
-# Lucas Lobrigato
+# Lobri de Paula
 
 **Bid Manager at Thales | Production & Supply Chain Engineer | Project Management**
 
-[Professional profile](#professional-profile) · [Expertise](#core-expertise) · [Technology](#technology-toolkit) · [Portfolio](#selected-personal-projects) · [Education](#education-and-professional-development) · [Contact](#connect)
+[Professional profile](#professional-profile) · [Expertise](#core-expertise) · [Technology](#technology-toolkit) · [Portfolio](#selected-personal-projects) · [Contact](#connect)
 
 ## Professional profile
 
@@ -58,9 +58,9 @@ AI-assisted research, analysis, software development, workflow automation and sp
 
 ### Development platforms
 
-![GitHub, Vercel, Supabase](assets/toolkit-platforms.svg)
+![GitHub, Vercel, Supabase, Unity, Unreal Engine](assets/toolkit-platforms.svg)
 
-Version control, collaborative development, web deployment, data services and application backends.
+Version control, collaborative development, web deployment, data services, application backends and game development.
 
 ## Selected personal projects
 
@@ -81,32 +81,11 @@ The projects below illustrate personal research and development interests, indep
 **Objective:** design interconnected fictional societies, economic and political systems, and tabletop RPG mechanics.  
 **Areas of application:** systems thinking, speculative design and narrative development.
 
-## Education and professional development
-
-- **Production Engineering** — engineering background with a supply chain focus.
-- **MBA in Project Management — USP/Esalq** (2025–2027, in progress).
-
-### Selected professional training and credentials
-
-| Year | Course or credential | Issuer |
-| --- | --- | --- |
-| 2026 | Analysis Methods: Project Feasibility | FGV Online |
-| 2026 | Negotiation Process: Associated Aspects | FGV Online |
-| 2026 | Supply Chain Analysis: Managing Simulations Using VBA | LinkedIn Learning Community |
-| 2026 | Supply Chain Foundations: Transportation Professional | CSCMP |
-| 2025 | Project Management: Traditional Approaches | Allevo for Business |
-| 2021 | Supplier Management: KPIs, SLA & SRM | Live University |
-| 2020 | Integrated Management System: Internal Auditor | SGS |
-
 ## Education volunteering
 
 **Formare — Fundação Iochpe** | Volunteer educator since March 2021.
 
 Teaching young apprentices in logistics and supply chain, health, safety, environment and quality, and supporting their professional development.
-
-## Languages
-
-**Portuguese:** native · **English:** advanced
 
 ## Working principles
 
@@ -114,9 +93,9 @@ I value practical problem-solving, evidence-based decisions, simplicity, continu
 
 ## Connect
 
-[LinkedIn — Lucas Lobrigato](https://www.linkedin.com/in/lucas-lobrigato-a27896127/) · [Public GitHub repositories](https://github.com/lobridepaula?tab=repositories) · [GitHub activity](https://github.com/lobridepaula)
+[LinkedIn — Lobri de Paula](https://www.linkedin.com/in/lucas-lobrigato-a27896127/) · [Public GitHub repositories](https://github.com/lobridepaula?tab=repositories) · [GitHub activity](https://github.com/lobridepaula)
 
-For credential verification and further career details, see my [public LinkedIn profile](https://www.linkedin.com/in/lucas-lobrigato-a27896127/).
+For further career details, see my [public LinkedIn profile](https://www.linkedin.com/in/lucas-lobrigato-a27896127/).
 
 ---
 

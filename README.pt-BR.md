@@ -1,12 +1,12 @@
 <p align="center"><a href="README.md">EN · English</a> | <strong>PT · Português</strong> · <a href="https://www.linkedin.com/in/lucas-lobrigato-a27896127/">LinkedIn</a></p>
 
-![Lucas Lobrigato — Engenheiro de Produção, Bid Manager, Defesa e Aeroespacial](assets/banner.pt-BR.svg)
+![Lobri de Paula — Engenheiro de Produção, Bid Manager, Defesa e Aeroespacial](assets/banner.pt-BR.svg)
 
-# Lucas Lobrigato
+# Lobri de Paula
 
 **Bid Manager na Thales | Engenheiro de Produção e Supply Chain | Gestão de Projetos**
 
-[Perfil profissional](#perfil-profissional) · [Competências](#competências-centrais) · [Tecnologias](#ferramentas-e-tecnologias) · [Portfólio](#projetos-pessoais-selecionados) · [Formação](#formação-e-desenvolvimento-profissional) · [Contato](#contato)
+[Perfil profissional](#perfil-profissional) · [Competências](#competências-centrais) · [Tecnologias](#ferramentas-e-tecnologias) · [Portfólio](#projetos-pessoais-selecionados) · [Contato](#contato)
 
 ## Perfil profissional
 
@@ -58,9 +58,9 @@ Pesquisa, análise e desenvolvimento assistidos por IA, automação de fluxos e 
 
 ### Plataformas de desenvolvimento
 
-![GitHub, Vercel, Supabase](assets/toolkit-platforms.svg)
+![GitHub, Vercel, Supabase, Unity, Unreal Engine](assets/toolkit-platforms.svg)
 
-Controle de versão, desenvolvimento colaborativo, publicação de aplicações web, serviços de dados e backends de aplicações.
+Controle de versão, desenvolvimento colaborativo, publicação de aplicações web, serviços de dados, backends de aplicações e desenvolvimento de jogos.
 
 ## Projetos pessoais selecionados
 
@@ -81,32 +81,11 @@ Os projetos abaixo ilustram interesses pessoais de pesquisa e desenvolvimento, i
 **Objetivo:** projetar sociedades fictícias interconectadas, sistemas econômicos e políticos e mecânicas de RPG de mesa.  
 **Áreas de aplicação:** pensamento sistêmico, design especulativo e desenvolvimento narrativo.
 
-## Formação e desenvolvimento profissional
-
-- **Engenharia de Produção** — formação em engenharia com foco em Supply Chain.
-- **MBA em Gestão de Projetos — USP/Esalq** (2025–2027, em andamento).
-
-### Cursos e credenciais profissionais selecionados
-
-| Ano | Curso ou credencial | Instituição emissora |
-| --- | --- | --- |
-| 2026 | Analysis Methods: Project Feasibility | FGV Online |
-| 2026 | Negotiation Process: Associated Aspects | FGV Online |
-| 2026 | Supply Chain Analysis: Managing Simulations Using VBA | LinkedIn Learning Community |
-| 2026 | Supply Chain Foundations: Transportation Professional | CSCMP |
-| 2025 | Project Management: Traditional Approaches | Allevo for Business |
-| 2021 | Supplier Management: KPIs, SLA & SRM | Live University |
-| 2020 | Integrated Management System: Internal Auditor | SGS |
-
 ## Voluntariado em educação
 
 **Formare — Fundação Iochpe** | Educador voluntário desde março de 2021.
 
 Ensino de jovens aprendizes em logística e cadeia de suprimentos, saúde, segurança, meio ambiente e qualidade, além de apoio ao desenvolvimento profissional.
-
-## Idiomas
-
-**Português:** nativo · **Inglês:** avançado
 
 ## Princípios de trabalho
 
@@ -114,9 +93,9 @@ Valorizo a resolução prática de problemas, decisões baseadas em evidências,
 
 ## Contato
 
-[LinkedIn — Lucas Lobrigato](https://www.linkedin.com/in/lucas-lobrigato-a27896127/) · [Repositórios públicos no GitHub](https://github.com/lobridepaula?tab=repositories) · [Atividade no GitHub](https://github.com/lobridepaula)
+[LinkedIn — Lobri de Paula](https://www.linkedin.com/in/lucas-lobrigato-a27896127/) · [Repositórios públicos no GitHub](https://github.com/lobridepaula?tab=repositories) · [Atividade no GitHub](https://github.com/lobridepaula)
 
-Consulte meu [perfil público no LinkedIn](https://www.linkedin.com/in/lucas-lobrigato-a27896127/) para verificar as credenciais e acessar mais detalhes da carreira.
+Consulte meu [perfil público no LinkedIn](https://www.linkedin.com/in/lucas-lobrigato-a27896127/) para acessar mais detalhes da carreira.
 
 ---
 

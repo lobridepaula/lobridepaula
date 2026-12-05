@@ -13,6 +13,9 @@ See [general asset notes](README.md). Brand artwork identifies tools; no endorse
 - Vercel: https://github.com/vercel/next.js/blob/canary/packages/create-next-app/templates/default/js/public/vercel.svg | blob 77053960334e2e34dc584dea8019925c3b4ccca9 | vendor/project artwork
 - Supabase: https://github.com/supabase/supabase/blob/master/apps/www/public/images/supabase-logo-icon.svg | blob 46740b0c5abf08020a22769b75882253e26d9f65 | vendor/project artwork
 
+- Unity: https://github.com/simple-icons/simple-icons/blob/develop/icons/unity.svg | blob a373b95af7f9d5950fccbcd655f14fd4fb95c660 | community-distributed artwork (Simple Icons, CC0; trademarks remain with owners)
+- Unreal Engine: https://github.com/simple-icons/simple-icons/blob/develop/icons/unrealengine.svg | blob 330d76379aec76cc06ce994c8aca14f72af41654 | community-distributed artwork (Simple Icons, CC0; trademarks remain with owners)
+
 ## License notices
 
 ### Octicons
