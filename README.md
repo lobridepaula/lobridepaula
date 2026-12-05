@@ -1,83 +1,123 @@
-<p align="center"><strong>EN · English</strong> | <a href="README.pt-BR.md">PT · Português</a></p>
+<p align="center"><strong>EN · English</strong> | <a href="README.pt-BR.md">PT · Português</a> · <a href="https://www.linkedin.com/in/lucas-lobrigato-a27896127/">LinkedIn</a></p>
 
-![Lobri — Production Engineer, Bid Manager, Defense and Aerospace](assets/banner.svg)
+![Lucas Lobrigato — Production Engineer, Bid Manager, Defense and Aerospace](assets/banner.svg)
 
-# Professional profile
+# Lucas Lobrigato
 
-**Production Engineering · Bid & Proposal Management · Supply Chain · Project Management**
+**Bid Manager at Thales | Production & Supply Chain Engineer | Project Management**
 
-[Expertise](#core-expertise) · [Portfolio](#selected-projects) · [Toolkit](#technology-toolkit) · [Education](#education-and-volunteering) · [Activity](#github-activity)
+[Professional profile](#professional-profile) · [Expertise](#core-expertise) · [Technology](#technology-toolkit) · [Portfolio](#selected-personal-projects) · [Education](#education-and-professional-development) · [Contact](#connect)
 
-I work at the intersection of engineering, management and technology, with professional experience in defense and aerospace, particularly air traffic management and surveillance systems.
+## Professional profile
 
-My interests include applying data, automation and software to practical engineering and management problems. I approach personal technology projects with an emphasis on simplicity, traceability and evidence-based decisions.
+I am a Brazilian Production Engineer with a background in supply chain and a career spanning bid and proposal management, procurement, supplier performance, quality assurance and project management. I currently work as a Bid Manager at Thales in the defense and aerospace sector, focusing on air traffic management and surveillance systems.
+
+My professional interests converge on complex decision-making, operational efficiency and the application of technology to engineering and management. I use data, business intelligence, programming and AI-assisted workflows to explore practical ways of improving processes, structuring information and supporting decisions.
+
+I am pursuing an MBA in Project Management at USP/Esalq (2025–2027), with academic emphasis on planning, risk and cost management, quality and traditional and agile project approaches. Outside my professional role, I develop personal software, automation and simulation projects and volunteer in vocational education.
 
 ## Core expertise
 
-- **Bid & Proposal Management:** proposal coordination, risk analysis and cross-functional collaboration.
-- **Supply Chain & Procurement:** sourcing, purchasing, supplier performance and quality assurance.
-- **Project Management:** planning, coordination and process improvement.
-- **Technology applied to engineering:** data analysis, workflow automation and AI-assisted software development.
+### Bid & proposal management
 
-## Selected projects
+Bid development and proposal coordination in complex technical environments; cross-functional collaboration, risk analysis, requirements alignment and structured decision support.
 
-![AI and workflow automation](assets/project-01.svg)
+### Supply chain & procurement
 
-**Focus:** integration of specialized AI agents, workflow automation, context recovery and evidence-based verification.  
-**Approach:** native tool capabilities, clear boundaries and traceable decisions.
+Purchasing and sourcing, supplier performance management, negotiation, quality assurance and process improvement. Professional development includes supplier KPIs, SLAs and SRM, supply chain simulations and transportation fundamentals.
 
-![Economic simulation](assets/project-02.svg)
+### Project management & operational excellence
 
-**Focus:** web-based management and economic simulations involving inventories, markets, logistics and decision-making.  
-**Approach:** model interconnected systems and explore emergent behavior through interactive applications.
+Project planning, coordination, risk assessment, process mapping, performance monitoring and continuous improvement. My management studies complement practical experience across engineering and business functions.
 
-![Systems and worldbuilding](assets/project-03.svg)
+### Data, analytics & automation
 
-**Focus:** fictional societies, political and economic systems, tabletop RPG design and speculative worldbuilding.  
-**Approach:** connect systems thinking, creative research and narrative design.
-
-Project descriptions are high-level summaries of personal work; no private repository details, proprietary information or unverified performance metrics are disclosed.
+Spreadsheet engineering, data preparation, reporting, business intelligence, process modeling and programming. I apply these disciplines to analytical workflows and personal technical experiments.
 
 ## Technology toolkit
 
+Tools and technologies I work with, organized by domain.
+
 ### Engineering & analytics
 
-![Microsoft Excel / VBA and Power Query](assets/toolkit-analytics.svg)
+![Excel, Visual Basic for Applications (VBA), Power Query, Power BI, Visio](assets/toolkit-analytics.svg)
 
-Spreadsheets, data preparation, reporting and process automation.
+Spreadsheet modeling and automation, data transformation, dashboards, business intelligence and process documentation.
 
 ### Software development
 
-![TypeScript and Python](assets/toolkit.svg)
+![TypeScript, JavaScript, Python, M Language](assets/toolkit.svg)
 
-Application development, scripting and data analysis. IndexedDB for browser-side data storage.
+Application development, scripting, data analysis and query transformation.
 
 ### Artificial intelligence
 
-![ChatGPT and AI agents](assets/toolkit-ai.svg)
+![ChatGPT, Claude, Codex, Claude Code, Gemini](assets/toolkit-ai.svg)
 
-AI-assisted development, specialized agents and workflow automation.
+AI-assisted research, analysis, software development, workflow automation and specialized agent systems.
 
 ### Development platforms
 
-![GitHub and Vercel](assets/toolkit-platforms.svg)
+![GitHub, Vercel, Supabase](assets/toolkit-platforms.svg)
 
-Version control, repository collaboration and web application deployment.
+Version control, collaborative development, web deployment, data services and application backends.
 
-## Education and volunteering
+## Selected personal projects
+
+The projects below illustrate personal research and development interests, independent of my professional work at Thales. Private repositories and proprietary information are not disclosed.
+
+![AI and workflow automation](assets/project-01.svg)
+
+**Objective:** explore coordinated AI agents, reusable workflows and automation with evidence-based validation.  
+**Areas of application:** context retrieval, structured outputs, tool integration and traceability.
+
+![Economic simulation](assets/project-02.svg)
+
+**Objective:** explore economic and management decisions through interactive simulations.  
+**Areas of application:** inventory, markets, logistics, business decisions and emergent behavior.
+
+![Systems and worldbuilding](assets/project-03.svg)
+
+**Objective:** design interconnected fictional societies, economic and political systems, and tabletop RPG mechanics.  
+**Areas of application:** systems thinking, speculative design and narrative development.
+
+## Education and professional development
 
 - **Production Engineering** — engineering background with a supply chain focus.
-- **MBA in Project Management, USP/Esalq** — in progress.
-- **Formare** — volunteer educator.
+- **MBA in Project Management — USP/Esalq** (2025–2027, in progress).
+
+### Selected professional training and credentials
+
+| Year | Course or credential | Issuer |
+| --- | --- | --- |
+| 2026 | Analysis Methods: Project Feasibility | FGV Online |
+| 2026 | Negotiation Process: Associated Aspects | FGV Online |
+| 2026 | Supply Chain Analysis: Managing Simulations Using VBA | LinkedIn Learning Community |
+| 2026 | Supply Chain Foundations: Transportation Professional | CSCMP |
+| 2025 | Project Management: Traditional Approaches | Allevo for Business |
+| 2021 | Supplier Management: KPIs, SLA & SRM | Live University |
+| 2020 | Integrated Management System: Internal Auditor | SGS |
+
+## Education volunteering
+
+**Formare — Fundação Iochpe** | Volunteer educator since March 2021.
+
+Teaching young apprentices in logistics and supply chain, health, safety, environment and quality, and supporting their professional development.
+
+## Languages
+
+**Portuguese:** native · **English:** advanced
 
 ## Working principles
 
-Favor simple, effective architectures; use structured data and evidence; automate repetitive work while preserving traceability; validate real outcomes rather than relying solely on documentation.
+I value practical problem-solving, evidence-based decisions, simplicity, continuous improvement, and clear documentation. I favor measurable outcomes over unnecessary process complexity and consider responsible information handling essential in technical and professional work.
 
-## GitHub activity
+## Connect
 
-[Public repositories](https://github.com/lobridepaula?tab=repositories) · [Contribution activity](https://github.com/lobridepaula)
+[LinkedIn — Lucas Lobrigato](https://www.linkedin.com/in/lucas-lobrigato-a27896127/) · [Public GitHub repositories](https://github.com/lobridepaula?tab=repositories) · [GitHub activity](https://github.com/lobridepaula)
+
+For credential verification and further career details, see my [public LinkedIn profile](https://www.linkedin.com/in/lucas-lobrigato-a27896127/).
 
 ---
 
-<p align="center"><sub>ENGINEERING · SYSTEMS · INTELLIGENCE</sub></p>
+<p align="center"><sub>ENGINEERING · MANAGEMENT · TECHNOLOGY</sub></p>

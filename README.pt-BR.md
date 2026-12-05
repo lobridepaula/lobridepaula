@@ -1,83 +1,123 @@
-<p align="center"><a href="README.md">EN · English</a> | <strong>PT · Português</strong></p>
+<p align="center"><a href="README.md">EN · English</a> | <strong>PT · Português</strong> · <a href="https://www.linkedin.com/in/lucas-lobrigato-a27896127/">LinkedIn</a></p>
 
-![Lobri — Engenheiro de Produção, Bid Manager, Defesa e Aeroespacial](assets/banner.pt-BR.svg)
+![Lucas Lobrigato — Engenheiro de Produção, Bid Manager, Defesa e Aeroespacial](assets/banner.pt-BR.svg)
 
-# Perfil profissional
+# Lucas Lobrigato
 
-**Engenharia de Produção · Gestão de Propostas · Supply Chain · Gestão de Projetos**
+**Bid Manager na Thales | Engenheiro de Produção e Supply Chain | Gestão de Projetos**
 
-[Competências](#competências-centrais) · [Portfólio](#projetos-selecionados) · [Toolkit](#ferramentas-e-tecnologias) · [Formação](#formação-e-voluntariado) · [Atividade](#atividade-no-github)
+[Perfil profissional](#perfil-profissional) · [Competências](#competências-centrais) · [Tecnologias](#ferramentas-e-tecnologias) · [Portfólio](#projetos-pessoais-selecionados) · [Formação](#formação-e-desenvolvimento-profissional) · [Contato](#contato)
 
-Atuo na interseção entre engenharia, gestão e tecnologia, com experiência profissional no setor de defesa e aeroespacial, especialmente em sistemas de gerenciamento e vigilância do tráfego aéreo.
+## Perfil profissional
 
-Meus interesses incluem aplicar dados, automação e software a problemas práticos de engenharia e gestão. Nos projetos pessoais de tecnologia, priorizo simplicidade, rastreabilidade e decisões baseadas em evidências.
+Sou engenheiro de produção brasileiro, com formação voltada à cadeia de suprimentos e trajetória em gestão de propostas, compras, desempenho de fornecedores, garantia da qualidade e gestão de projetos. Atualmente atuo como Bid Manager na Thales, no setor de defesa e aeroespacial, com foco em sistemas de gerenciamento e vigilância do tráfego aéreo.
+
+Meus interesses profissionais convergem para a tomada de decisões complexas, a eficiência operacional e a aplicação de tecnologia à engenharia e à gestão. Utilizo dados, inteligência de negócios, programação e fluxos assistidos por IA para explorar formas práticas de melhorar processos, estruturar informações e apoiar decisões.
+
+Curso MBA em Gestão de Projetos na USP/Esalq (2025–2027), com ênfase acadêmica em planejamento, gestão de riscos e custos, qualidade e abordagens tradicionais e ágeis de projetos. Fora da atuação profissional, desenvolvo projetos pessoais de software, automação e simulação e atuo como voluntário na educação profissional.
 
 ## Competências centrais
 
-- **Gestão de Propostas:** coordenação de propostas, análise de riscos e colaboração entre áreas.
-- **Supply Chain e Compras:** sourcing, compras, desempenho de fornecedores e garantia da qualidade.
-- **Gestão de Projetos:** planejamento, coordenação e melhoria de processos.
-- **Tecnologia aplicada à engenharia:** análise de dados, automação de fluxos e desenvolvimento de software assistido por IA.
+### Gestão de propostas
 
-## Projetos selecionados
+Desenvolvimento e coordenação de propostas em ambientes técnicos complexos; colaboração entre áreas, análise de riscos, alinhamento de requisitos e apoio estruturado à tomada de decisões.
 
-![IA e automação de fluxos](assets/project-01.pt-BR.svg)
+### Supply Chain e Compras
 
-**Foco:** integração de agentes especializados de IA, automação de fluxos, recuperação de contexto e validação baseada em evidências.  
-**Abordagem:** capacidades nativas das ferramentas, limites claros e decisões rastreáveis.
+Compras e sourcing, gestão do desempenho de fornecedores, negociação, garantia da qualidade e melhoria de processos. Meu desenvolvimento profissional inclui indicadores de fornecedores, SLA e SRM, simulações de cadeia de suprimentos e fundamentos de transporte.
 
-![Simulação econômica](assets/project-02.pt-BR.svg)
+### Gestão de Projetos e Excelência Operacional
 
-**Foco:** simulações web de gestão e economia envolvendo estoques, mercados, logística e tomada de decisão.  
-**Abordagem:** modelar sistemas interconectados e explorar comportamentos emergentes em aplicações interativas.
+Planejamento, coordenação, análise de riscos, mapeamento de processos, acompanhamento de desempenho e melhoria contínua. Meus estudos em gestão complementam a experiência prática em funções de engenharia e negócios.
 
-![Sistemas e worldbuilding](assets/project-03.pt-BR.svg)
+### Dados, análise e automação
 
-**Foco:** sociedades fictícias, sistemas políticos e econômicos, design de RPG de mesa e worldbuilding especulativo.  
-**Abordagem:** conectar pensamento sistêmico, pesquisa criativa e design narrativo.
-
-As descrições apresentam projetos pessoais em alto nível, sem divulgar detalhes de repositórios privados, informações proprietárias ou métricas de desempenho não verificadas.
+Engenharia de planilhas, preparação de dados, relatórios, inteligência de negócios, modelagem de processos e programação. Aplico essas disciplinas em fluxos analíticos e experimentos técnicos pessoais.
 
 ## Ferramentas e tecnologias
 
+Ferramentas e tecnologias que utilizo, organizadas por domínio.
+
 ### Engenharia e análise de dados
 
-![Microsoft Excel / VBA e Power Query](assets/toolkit-analytics.svg)
+![Excel, Visual Basic for Applications (VBA), Power Query, Power BI, Visio](assets/toolkit-analytics.svg)
 
-Planilhas, preparação de dados, relatórios e automação de processos.
+Modelagem e automação de planilhas, transformação de dados, dashboards, inteligência de negócios e documentação de processos.
 
 ### Desenvolvimento de software
 
-![TypeScript e Python](assets/toolkit.svg)
+![TypeScript, JavaScript, Python, M Language](assets/toolkit.svg)
 
-Desenvolvimento de aplicações, scripts e análise de dados. IndexedDB para armazenamento de dados no navegador.
+Desenvolvimento de aplicações, scripts, análise de dados e transformação de consultas.
 
 ### Inteligência artificial
 
-![ChatGPT e agentes de IA](assets/toolkit-ai.svg)
+![ChatGPT, Claude, Codex, Claude Code, Gemini](assets/toolkit-ai.svg)
 
-Desenvolvimento assistido por IA, agentes especializados e automação de fluxos.
+Pesquisa, análise e desenvolvimento assistidos por IA, automação de fluxos e sistemas de agentes especializados.
 
 ### Plataformas de desenvolvimento
 
-![GitHub e Vercel](assets/toolkit-platforms.svg)
+![GitHub, Vercel, Supabase](assets/toolkit-platforms.svg)
 
-Controle de versão, colaboração em repositórios e publicação de aplicações web.
+Controle de versão, desenvolvimento colaborativo, publicação de aplicações web, serviços de dados e backends de aplicações.
 
-## Formação e voluntariado
+## Projetos pessoais selecionados
+
+Os projetos abaixo ilustram interesses pessoais de pesquisa e desenvolvimento, independentes de minha atuação profissional na Thales. Repositórios privados e informações proprietárias não são divulgados.
+
+![IA e automação de fluxos](assets/project-01.pt-BR.svg)
+
+**Objetivo:** explorar agentes de IA coordenados, fluxos reutilizáveis e automação com validação baseada em evidências.  
+**Áreas de aplicação:** recuperação de contexto, saídas estruturadas, integração de ferramentas e rastreabilidade.
+
+![Simulação econômica](assets/project-02.pt-BR.svg)
+
+**Objetivo:** explorar decisões econômicas e gerenciais por meio de simulações interativas.  
+**Áreas de aplicação:** estoques, mercados, logística, decisões de negócios e comportamento emergente.
+
+![Sistemas e worldbuilding](assets/project-03.pt-BR.svg)
+
+**Objetivo:** projetar sociedades fictícias interconectadas, sistemas econômicos e políticos e mecânicas de RPG de mesa.  
+**Áreas de aplicação:** pensamento sistêmico, design especulativo e desenvolvimento narrativo.
+
+## Formação e desenvolvimento profissional
 
 - **Engenharia de Produção** — formação em engenharia com foco em Supply Chain.
-- **MBA em Gestão de Projetos, USP/Esalq** — em andamento.
-- **Formare** — educador voluntário.
+- **MBA em Gestão de Projetos — USP/Esalq** (2025–2027, em andamento).
+
+### Cursos e credenciais profissionais selecionados
+
+| Ano | Curso ou credencial | Instituição emissora |
+| --- | --- | --- |
+| 2026 | Analysis Methods: Project Feasibility | FGV Online |
+| 2026 | Negotiation Process: Associated Aspects | FGV Online |
+| 2026 | Supply Chain Analysis: Managing Simulations Using VBA | LinkedIn Learning Community |
+| 2026 | Supply Chain Foundations: Transportation Professional | CSCMP |
+| 2025 | Project Management: Traditional Approaches | Allevo for Business |
+| 2021 | Supplier Management: KPIs, SLA & SRM | Live University |
+| 2020 | Integrated Management System: Internal Auditor | SGS |
+
+## Voluntariado em educação
+
+**Formare — Fundação Iochpe** | Educador voluntário desde março de 2021.
+
+Ensino de jovens aprendizes em logística e cadeia de suprimentos, saúde, segurança, meio ambiente e qualidade, além de apoio ao desenvolvimento profissional.
+
+## Idiomas
+
+**Português:** nativo · **Inglês:** avançado
 
 ## Princípios de trabalho
 
-Priorizar arquiteturas simples e eficazes; utilizar dados estruturados e evidências; automatizar atividades repetitivas com rastreabilidade; validar resultados reais, sem depender apenas de documentação.
+Valorizo a resolução prática de problemas, decisões baseadas em evidências, simplicidade, melhoria contínua e documentação clara. Priorizo resultados mensuráveis em vez de complexidade desnecessária de processos e considero o tratamento responsável de informações essencial em atividades técnicas e profissionais.
 
-## Atividade no GitHub
+## Contato
 
-[Repositórios públicos](https://github.com/lobridepaula?tab=repositories) · [Atividade de contribuições](https://github.com/lobridepaula)
+[LinkedIn — Lucas Lobrigato](https://www.linkedin.com/in/lucas-lobrigato-a27896127/) · [Repositórios públicos no GitHub](https://github.com/lobridepaula?tab=repositories) · [Atividade no GitHub](https://github.com/lobridepaula)
+
+Consulte meu [perfil público no LinkedIn](https://www.linkedin.com/in/lucas-lobrigato-a27896127/) para verificar as credenciais e acessar mais detalhes da carreira.
 
 ---
 
-<p align="center"><sub>ENGENHARIA · SISTEMAS · INTELIGÊNCIA</sub></p>
+<p align="center"><sub>ENGENHARIA · GESTÃO · TECNOLOGIA</sub></p>
