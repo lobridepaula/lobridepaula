@@ -38,14 +38,7 @@ Spreadsheet engineering, data preparation, reporting, business intelligence, pro
 
 A conceptual map of how I bring engineering, management and technology together in decision-making. It describes my professional focus, not an internal Thales process.
 
-```mermaid
-flowchart TD
-    A["Technical and business requirements"] --> B["Engineering and supply chain"]
-    A --> C["Bid and project management"]
-    B --> D["Data analysis and risk assessment"]
-    C --> D
-    D --> E["Integrated decision support"]
-```
+![Connecting disciplines](assets/disciplines.svg)
 
 Engineering and management provide complementary perspectives, brought together through analysis and risk assessment to support decisions.
 
@@ -110,15 +103,7 @@ I value practical problem-solving, evidence-based decisions, simplicity, continu
 
 An illustrative iteration cycle for personal technology projects, based on my working principles.
 
-```mermaid
-flowchart TD
-    A["Define the problem"] --> B["Analyze data and constraints"]
-    B --> C["Model a solution"]
-    C --> D["Implement or automate"]
-    D --> E{"Outcome verified?"}
-    E -->|Yes| F["Document and improve"]
-    E -->|No| B
-```
+![From a problem to a verified solution](assets/solution-cycle.svg)
 
 Define, analyze, model, implement and validate. If the outcome is not verified, return to analysis; otherwise, document the result and continue improving.
 

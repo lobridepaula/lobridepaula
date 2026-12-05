@@ -38,14 +38,7 @@ Engenharia de planilhas, preparação de dados, relatórios, inteligência de ne
 
 Mapa conceitual de como reúno engenharia, gestão e tecnologia na tomada de decisões. Representa meu foco profissional, não um processo interno da Thales.
 
-```mermaid
-flowchart TD
-    A["Requisitos técnicos e de negócio"] --> B["Engenharia e Supply Chain"]
-    A --> C["Gestão de propostas e projetos"]
-    B --> D["Análise de dados e riscos"]
-    C --> D
-    D --> E["Apoio integrado à decisão"]
-```
+![Integração de disciplinas](assets/disciplines.pt-BR.svg)
 
 Engenharia e gestão oferecem perspectivas complementares, integradas por meio da análise de dados e riscos para apoiar decisões.
 
@@ -110,15 +103,7 @@ Valorizo a resolução prática de problemas, decisões baseadas em evidências,
 
 Ciclo iterativo ilustrativo para projetos pessoais de tecnologia, baseado nos meus princípios de trabalho.
 
-```mermaid
-flowchart TD
-    A["Definir o problema"] --> B["Analisar dados e restrições"]
-    B --> C["Modelar uma solução"]
-    C --> D["Implementar ou automatizar"]
-    D --> E{"Resultado verificado?"}
-    E -->|Sim| F["Documentar e melhorar"]
-    E -->|Não| B
-```
+![Do problema à solução verificada](assets/solution-cycle.pt-BR.svg)
 
 Definir, analisar, modelar, implementar e validar. Se o resultado não estiver verificado, retornar à análise; caso contrário, documentar e continuar melhorando.
 
