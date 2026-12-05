@@ -4,11 +4,11 @@
 
 # Lobri de Paula
 
-**Engenharia · Gestão · Tecnologia aplicada**
+**Engenharia · Gestão · Tecnologia Aplicada**
 
-[Perfil profissional](#perfil-profissional) · [Competências](#competências-centrais) · [Tecnologias](#ferramentas-e-tecnologias) · [Portfólio](#projetos-pessoais-selecionados) · [Abordagem](#princípios-de-trabalho) · [Contato](#contato)
+[Perfil Profissional](#perfil-profissional) · [Competências](#competências-centrais) · [Tecnologias](#ferramentas-e-tecnologias) · [Portfólio](#projetos-pessoais-selecionados) · [Abordagem](#princípios-de-trabalho) · [Contato](#contato)
 
-## Perfil profissional
+## Perfil Profissional
 
 Sou engenheiro de produção brasileiro, com formação voltada à cadeia de suprimentos e trajetória em gestão de propostas, compras, desempenho de fornecedores, garantia da qualidade e gestão de projetos. Atualmente atuo como Bid Manager na Thales, no setor de defesa e aeroespacial, com foco em sistemas de gerenciamento e vigilância do tráfego aéreo.
 
@@ -16,9 +16,9 @@ Meus interesses profissionais convergem para a tomada de decisões complexas, a 
 
 Curso MBA em Gestão de Projetos na USP/Esalq (2025–2027), com ênfase acadêmica em planejamento, gestão de riscos e custos, qualidade e abordagens tradicionais e ágeis de projetos. Fora da atuação profissional, desenvolvo projetos pessoais de software, automação e simulação e atuo como voluntário na educação profissional.
 
-## Competências centrais
+## Competências Centrais
 
-### Gestão de propostas
+### Gestão de Propostas
 
 Desenvolvimento e coordenação de propostas em ambientes técnicos complexos; colaboração entre áreas, análise de riscos, alinhamento de requisitos e apoio estruturado à tomada de decisões.
 
@@ -30,80 +30,80 @@ Compras e sourcing, gestão do desempenho de fornecedores, negociação, garanti
 
 Planejamento, coordenação, análise de riscos, mapeamento de processos, acompanhamento de desempenho e melhoria contínua. Meus estudos em gestão complementam a experiência prática em funções de engenharia e negócios.
 
-### Dados, análise e automação
+### Dados, Análise e Automação
 
 Engenharia de planilhas, preparação de dados, relatórios, inteligência de negócios, modelagem de processos e programação. Aplico essas disciplinas em fluxos analíticos e experimentos técnicos pessoais.
 
-### Integração de disciplinas
+### Integração de Disciplinas
 
 Mapa conceitual de como reúno engenharia, gestão e tecnologia na tomada de decisões. Representa meu foco profissional, não um processo interno da Thales.
 
-![Integração de disciplinas](assets/disciplines.pt-BR.svg)
+![Integração de Disciplinas](assets/disciplines.pt-BR.svg)
 
 Engenharia e gestão oferecem perspectivas complementares, integradas por meio da análise de dados e riscos para apoiar decisões.
 
-## Ferramentas e tecnologias
+## Ferramentas e Tecnologias
 
 Ferramentas e tecnologias que utilizo, organizadas por domínio.
 
-### Engenharia e análise de dados
+### Engenharia e Análise de Dados
 
 ![Excel, Visual Basic for Applications (VBA), Power Query, Power BI, Visio](assets/toolkit-analytics.svg)
 
 Modelagem e automação de planilhas, transformação de dados, dashboards, inteligência de negócios e documentação de processos.
 
-### Desenvolvimento de software
+### Desenvolvimento de Software
 
 ![TypeScript, JavaScript, Python, M Language](assets/toolkit.svg)
 
 Desenvolvimento de aplicações, scripts, análise de dados e transformação de consultas.
 
-### Inteligência artificial
+### Inteligência Artificial
 
 ![ChatGPT, Claude, Codex, Claude Code, Gemini](assets/toolkit-ai.svg)
 
 Pesquisa, análise e desenvolvimento assistidos por IA, automação de fluxos e sistemas de agentes especializados.
 
-### Plataformas de desenvolvimento
+### Plataformas de Desenvolvimento
 
 ![GitHub, Vercel, Supabase, Unity, Unreal Engine](assets/toolkit-platforms.svg)
 
 Controle de versão, desenvolvimento colaborativo, publicação de aplicações web, serviços de dados, backends de aplicações e desenvolvimento de jogos.
 
-## Projetos pessoais selecionados
+## Projetos Pessoais Selecionados
 
 Os projetos abaixo ilustram interesses pessoais de pesquisa e desenvolvimento, independentes de minha atuação profissional na Thales. Repositórios privados e informações proprietárias não são divulgados.
 
-![IA e automação de fluxos](assets/project-01.pt-BR.svg)
+![IA e Automação de Fluxos](assets/project-01.pt-BR.svg)
 
 **Objetivo:** explorar agentes de IA coordenados, fluxos reutilizáveis e automação com validação baseada em evidências.  
 **Áreas de aplicação:** recuperação de contexto, saídas estruturadas, integração de ferramentas e rastreabilidade.
 
-![Simulação econômica](assets/project-02.pt-BR.svg)
+![Simulação Econômica](assets/project-02.pt-BR.svg)
 
 **Objetivo:** explorar decisões econômicas e gerenciais por meio de simulações interativas.  
 **Áreas de aplicação:** estoques, mercados, logística, decisões de negócios e comportamento emergente.
 
-![Sistemas e worldbuilding](assets/project-03.pt-BR.svg)
+![Sistemas e Worldbuilding](assets/project-03.pt-BR.svg)
 
 **Objetivo:** projetar sociedades fictícias interconectadas, sistemas econômicos e políticos e mecânicas de RPG de mesa.  
 **Áreas de aplicação:** pensamento sistêmico, design especulativo e desenvolvimento narrativo.
 
-## Voluntariado em educação
+## Voluntariado em Educação
 
 **Formare — Fundação Iochpe** | Educador voluntário desde março de 2021.
 
 Ensino de jovens aprendizes em logística e cadeia de suprimentos, saúde, segurança, meio ambiente e qualidade, além de apoio ao desenvolvimento profissional.
 
-## Princípios de trabalho
+## Princípios de Trabalho
 
 Valorizo a resolução prática de problemas, decisões baseadas em evidências, simplicidade, melhoria contínua e documentação clara. Priorizo resultados mensuráveis em vez de complexidade desnecessária de processos e considero o tratamento responsável de informações essencial em atividades técnicas e profissionais.
 
-### Do problema à solução verificada
+### Do Problema à Solução Verificada
 
 Ciclo iterativo ilustrativo para projetos pessoais de tecnologia, baseado nos meus princípios de trabalho.
 
-![Do problema à solução verificada](assets/solution-cycle.pt-BR.svg)
+![Do Problema à Solução Verificada](assets/solution-cycle.pt-BR.svg)
 
 Definir, analisar, modelar, implementar e validar. Se o resultado não estiver verificado, retornar à análise; caso contrário, documentar e continuar melhorando.
 
