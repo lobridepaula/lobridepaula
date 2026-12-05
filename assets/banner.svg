@@ -1,33 +1,50 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="560" viewBox="0 0 900 560" role="img" aria-labelledby="title desc">
-<title id="title">Lobri de Paula — Production Engineer, Bid Manager | Thales</title><desc id="desc">Professional portfolio in engineering, management and technology, with a surveillance-inspired visual composition.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1280" viewBox="0 0 900 1280" role="img" aria-labelledby="title desc">
+<title id="title">Lobri de Paula — Production Engineer, Bid Manager | Thales</title>
+<desc id="desc">Defense &amp; Aerospace. Air traffic management. Surveillance systems. Bid &amp; proposal management: Requirements · risk · coordination. Supply chain &amp; procurement: Sourcing · supplier performance · quality. Project management: Planning · risk · continuous improvement. Data, analytics &amp; automation: Business intelligence · software · AI</desc>
 <defs>
-<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#172d3d"/><stop offset=".55" stop-color="#101d2b"/><stop offset="1" stop-color="#09121c"/></linearGradient>
-<radialGradient id="glow"><stop stop-color="#247d8b" stop-opacity=".26"/><stop offset="1" stop-color="#247d8b" stop-opacity="0"/></radialGradient>
-<pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#6b9eb0" stroke-opacity=".11" stroke-width="1"/></pattern>
-<linearGradient id="sweep" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#63e2e2" stop-opacity=".04"/><stop offset="1" stop-color="#63e2e2" stop-opacity=".25"/></linearGradient>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#182e40"/><stop offset=".46" stop-color="#101e2c"/><stop offset="1" stop-color="#09131e"/></linearGradient>
+<radialGradient id="glow"><stop stop-color="#2f9ba4" stop-opacity=".19"/><stop offset="1" stop-color="#2f9ba4" stop-opacity="0"/></radialGradient>
+<linearGradient id="sectorBg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#173344"/><stop offset="1" stop-color="#0c1a27"/></linearGradient>
+<linearGradient id="beam" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#78e5dd" stop-opacity=".03"/><stop offset="1" stop-color="#78e5dd" stop-opacity=".27"/></linearGradient>
+<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" stroke="#6c9bab" stroke-opacity=".095" fill="none"/></pattern>
+<pattern id="microgrid" width="18" height="18" patternUnits="userSpaceOnUse"><path d="M18 0H0V18" stroke="#578498" stroke-opacity=".12" fill="none"/></pattern>
 </defs>
-<rect x="2" y="2" width="896" height="556" rx="22" fill="url(#bg)" stroke="#456478" stroke-width="2"/>
-<rect x="18" y="18" width="864" height="524" rx="10" fill="url(#grid)"/>
-<circle cx="720" cy="226" r="205" fill="url(#glow)"/>
-<g fill="none" stroke="#6bd7de" stroke-width="2"><path d="M22 72V22H72M828 22H878V72M22 488V538H72M828 538H878V488"/><path d="M34 91H866" stroke="#38566a" stroke-width="1"/><path d="M34 91H235" stroke-width="3"/></g>
-<g font-family="Arial,sans-serif">
-<text x="36" y="58" fill="#8ddce1" font-size="20" letter-spacing="3" font-weight="600">PROFESSIONAL PORTFOLIO</text>
-<text x="864" y="58" text-anchor="end" fill="#94afc1" font-size="17" letter-spacing="1.5">PROFILE / BRAZIL</text>
-<text x="32" y="167" font-size="68" font-weight="700" fill="#f3f9ff">Lobri de Paula</text>
-<text x="36" y="218" font-size="32" font-weight="600" fill="#d9eaf4">Production Engineer</text>
-<text x="36" y="259" font-size="29" fill="#b6d1df">Bid Manager | Thales</text>
-<text x="36" y="299" font-size="26" fill="#8ddce1">Defense &amp; Aerospace</text>
-<text x="36" y="360" font-size="17" font-weight="600" letter-spacing="2.5" fill="#8ddce1">AREAS OF EXPERTISE</text>
+<rect x="2" y="2" width="896" height="1276" rx="24" fill="url(#bg)" stroke="#456478" stroke-width="2"/>
+<rect x="17" y="17" width="866" height="1246" rx="15" fill="url(#grid)"/>
+<circle cx="684" cy="244" r="290" fill="url(#glow)"/>
+<g font-family="Arial,Helvetica,sans-serif">
+<path d="M24 80V24H80M820 24H876V80M24 1200V1256H80M820 1256H876V1200" fill="none" stroke="#79d9de" stroke-width="2"/>
+<text x="48" y="70" font-size="22" font-weight="600" letter-spacing="3" fill="#9de3e5">PROFESSIONAL PORTFOLIO</text>
+<text x="852" y="70" text-anchor="end" font-size="21" letter-spacing="2" fill="#b7cbd9">BRAZIL</text>
+<path d="M48 94H852" stroke="#3b596d"/><path d="M48 94H268" stroke="#79d9de" stroke-width="3"/>
+<text x="44" y="190" font-size="82" font-weight="700" fill="#f2f8ff">Lobri de Paula</text>
+<text x="48" y="253" font-size="40" font-weight="600" fill="#dfedf7">Production Engineer</text>
+<text x="48" y="303" font-size="38" font-weight="600" fill="#b4e6e9">Bid Manager | Thales</text>
+<text x="48" y="349" font-size="31" fill="#c3d6e1">Defense &amp; Aerospace</text>
+<g transform="translate(48 397)">
+<rect width="804" height="260" rx="16" fill="url(#sectorBg)" stroke="#416679" stroke-width="1.5"/>
+<rect x="12" y="12" width="780" height="236" rx="9" fill="url(#microgrid)"/>
+<path d="M20 30V20H40M764 20H784V40M20 220V240H40M764 240H784V220" fill="none" stroke="#6096a7" stroke-width="1.5"/>
+<text x="28" y="49" font-size="21" font-weight="600" letter-spacing="2.3" fill="#9de3e5">SECTOR FOCUS</text>
+<text x="28" y="106" font-size="39" font-weight="700" fill="#eef7ff">Air traffic</text>
+<text x="28" y="151" font-size="39" font-weight="700" fill="#eef7ff">management</text>
+<path d="M28 172H460" stroke="#52798a" stroke-opacity=".75"/>
+<text x="28" y="213" font-size="29" fill="#bad6e0">Surveillance systems</text>
+<g transform="translate(663 130)">
+<circle r="108" fill="#081823" fill-opacity=".7" stroke="#436779"/>
+<g stroke="#547e90" fill="none" stroke-width="1.2"><circle r="84"/><circle r="60"/><circle r="36"/><circle r="12"/><path d="M-108 0H108M0 -108V108M-76 -76L76 76M-76 76L76 -76" stroke-opacity=".55"/></g>
+<path d="M0 0L76 -76A108 108 0 0 1 108 0Z" fill="url(#beam)"/><path d="M0 0L76 -76" stroke="#8ce8e5" stroke-width="2.2"/>
+<path d="M-65 43L-39 14 5 28 38 -9 76 -32" stroke="#71c6d0" stroke-width="1.7" stroke-dasharray="5 5" fill="none"/>
+<g fill="#c0f6ed"><circle cx="-39" cy="14" r="4"/><circle cx="38" cy="-9" r="4"/><circle cx="55" cy="-55" r="5"/></g>
+<g fill="none" stroke="#7796a9" stroke-width="2"><path transform="rotate(0)" d="M0 -116V-106"/><path transform="rotate(15)" d="M0 -116V-111"/><path transform="rotate(30)" d="M0 -116V-111"/><path transform="rotate(45)" d="M0 -116V-111"/><path transform="rotate(60)" d="M0 -116V-111"/><path transform="rotate(75)" d="M0 -116V-111"/><path transform="rotate(90)" d="M0 -116V-106"/><path transform="rotate(105)" d="M0 -116V-111"/><path transform="rotate(120)" d="M0 -116V-111"/><path transform="rotate(135)" d="M0 -116V-111"/><path transform="rotate(150)" d="M0 -116V-111"/><path transform="rotate(165)" d="M0 -116V-111"/><path transform="rotate(180)" d="M0 -116V-106"/><path transform="rotate(195)" d="M0 -116V-111"/><path transform="rotate(210)" d="M0 -116V-111"/><path transform="rotate(225)" d="M0 -116V-111"/><path transform="rotate(240)" d="M0 -116V-111"/><path transform="rotate(255)" d="M0 -116V-111"/><path transform="rotate(270)" d="M0 -116V-106"/><path transform="rotate(285)" d="M0 -116V-111"/><path transform="rotate(300)" d="M0 -116V-111"/><path transform="rotate(315)" d="M0 -116V-111"/><path transform="rotate(330)" d="M0 -116V-111"/><path transform="rotate(345)" d="M0 -116V-111"/></g>
+<path d="M-94 -97H-111V-79M94 97H111V79" stroke="#85c5cc" fill="none"/>
 </g>
-<g transform="translate(735 220)">
-<circle r="117" fill="#091722" fill-opacity=".55" stroke="#385c71" stroke-width="1.5"/>
-<g stroke="#527b8c" stroke-opacity=".8" fill="none"><circle r="93"/><circle r="69"/><circle r="45"/><circle r="21"/><path d="M-117 0H117M0 -117V117M-83 -83L83 83M-83 83L83 -83" stroke-opacity=".45"/><path d="M-132 0H-122M122 0H132M0 -132V-122M0 122V132" stroke-width="2"/></g>
-<path d="M0 0L83 -83A117 117 0 0 1 117 0Z" fill="url(#sweep)"/>
-<path d="M0 0L83 -83" stroke="#91f0ec" stroke-width="2.2"/><circle cx="59" cy="-59" r="5" fill="#b7fff0"/><circle cx="-43" cy="36" r="3" fill="#7cb9c8"/>
-<g stroke="#5d8293" fill="none" stroke-width="1.4"><path d="M-101 -99h-25v25M101 99h25V74"/></g>
 </g>
-<g transform="translate(34 382)"><rect width="268" height="112" rx="12" fill="#102331" stroke="#3a5b6e"/><path d="M0 12V100" stroke="#70d9df" stroke-width="3"/><g transform="translate(16 18) scale(.8)" stroke="#83dce1" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M3 28V8L20 1 37 8V28L20 37Z M3 8L20 17 37 8M20 17V37"/></g><text x="57" y="43" font-family="Arial,sans-serif" font-size="21" font-weight="700" fill="#e9f5ff">ENGINEERING</text><text x="16" y="81" font-family="Arial,sans-serif" font-size="20" fill="#bdd3df">Supply chain &amp; sourcing</text></g>
-<g transform="translate(316 382)"><rect width="268" height="112" rx="12" fill="#102331" stroke="#3a5b6e"/><path d="M0 12V100" stroke="#70d9df" stroke-width="3"/><g transform="translate(16 18) scale(.8)" stroke="#83dce1" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="6" width="32" height="29" rx="3"/><path d="M13 6V1H27V6M11 16H29M11 23H29M11 30H23"/></g><text x="57" y="43" font-family="Arial,sans-serif" font-size="21" font-weight="700" fill="#e9f5ff">MANAGEMENT</text><text x="16" y="81" font-family="Arial,sans-serif" font-size="20" fill="#bdd3df">Bids &amp; projects</text></g>
-<g transform="translate(598 382)"><rect width="268" height="112" rx="12" fill="#102331" stroke="#3a5b6e"/><path d="M0 12V100" stroke="#70d9df" stroke-width="3"/><g transform="translate(16 18) scale(.8)" stroke="#83dce1" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M2 27L12 17 21 23 37 5M27 5H37V15M2 37H37"/></g><text x="57" y="43" font-family="Arial,sans-serif" font-size="21" font-weight="700" fill="#e9f5ff">TECHNOLOGY</text><text x="16" y="81" font-family="Arial,sans-serif" font-size="20" fill="#bdd3df">Data &amp; automation</text></g>
-<path d="M34 514H866" stroke="#38566a"/><text x="36" y="538" font-family="Arial,sans-serif" font-size="15" letter-spacing="2" fill="#8ddce1">STRATEGY • SYSTEMS • INTELLIGENCE</text>
+<text x="48" y="714" font-size="24" font-weight="700" letter-spacing="2" fill="#9de3e5">CORE PROFESSIONAL EXPERTISE</text>
+<g transform="translate(48 750)"><rect width="804" height="101" rx="14" fill="#142735" stroke="#36576a" stroke-width="1.5"/><path d="M1 16V85" stroke="#78d9de" stroke-width="3"/><rect x="16" y="16" width="69" height="69" rx="11" fill="#0c1b27" stroke="#3a6074"/><g transform="translate(19 18)" fill="none" stroke="#9ce3e6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><rect x="10" y="11" width="44" height="46" rx="5"/><path d="M23 11V5H41V11M20 25H44M20 34H44M20 43H35"/><path d="M39 48L44 53 54 42"/></g><text x="109" y="43" font-size="34" font-weight="700" fill="#edf6ff">Bid &amp; proposal management</text><text x="109" y="77" font-size="25" fill="#c3d6e1">Requirements · risk · coordination</text></g>
+<g transform="translate(48 866)"><rect width="804" height="101" rx="14" fill="#142735" stroke="#36576a" stroke-width="1.5"/><path d="M1 16V85" stroke="#78d9de" stroke-width="3"/><rect x="16" y="16" width="69" height="69" rx="11" fill="#0c1b27" stroke="#3a6074"/><g transform="translate(19 18)" fill="none" stroke="#9ce3e6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M8 21L32 9 56 21V46L32 58 8 46Z M8 21L32 33 56 21M32 33V58M20 15L44 27"/></g><text x="109" y="43" font-size="34" font-weight="700" fill="#edf6ff">Supply chain &amp; procurement</text><text x="109" y="77" font-size="25" fill="#c3d6e1">Sourcing · supplier performance · quality</text></g>
+<g transform="translate(48 982)"><rect width="804" height="101" rx="14" fill="#142735" stroke="#36576a" stroke-width="1.5"/><path d="M1 16V85" stroke="#78d9de" stroke-width="3"/><rect x="16" y="16" width="69" height="69" rx="11" fill="#0c1b27" stroke="#3a6074"/><g transform="translate(19 18)" fill="none" stroke="#9ce3e6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="12" width="48" height="44" rx="5"/><path d="M8 25H56M20 6V18M44 6V18M18 35H31M18 44H42M38 35H48"/></g><text x="109" y="43" font-size="34" font-weight="700" fill="#edf6ff">Project management</text><text x="109" y="77" font-size="25" fill="#c3d6e1">Planning · risk · continuous improvement</text></g>
+<g transform="translate(48 1098)"><rect width="804" height="101" rx="14" fill="#142735" stroke="#36576a" stroke-width="1.5"/><path d="M1 16V85" stroke="#78d9de" stroke-width="3"/><rect x="16" y="16" width="69" height="69" rx="11" fill="#0c1b27" stroke="#3a6074"/><g transform="translate(19 18)" fill="none" stroke="#9ce3e6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M8 9V55H58M15 44L26 33 37 39 55 15M42 15H55V28"/><circle cx="26" cy="33" r="3"/><circle cx="37" cy="39" r="3"/></g><text x="109" y="43" font-size="34" font-weight="700" fill="#edf6ff">Data, analytics &amp; automation</text><text x="109" y="77" font-size="25" fill="#c3d6e1">Business intelligence · software · AI</text></g>
+<path d="M48 1233H852" stroke="#3b596d"/><text x="450" y="1256" text-anchor="middle" font-size="17" font-weight="600" letter-spacing="2" fill="#a5dce1">ENGINEERING / MANAGEMENT / TECHNOLOGY</text>
+</g>
 </svg>
