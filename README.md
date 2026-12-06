@@ -1,9 +1,12 @@
-[![English](assets/nav-english.svg)](README.md) [![Português](assets/nav-portugues.svg)](README.pt-BR.md) [![LinkedIn](assets/nav-linkedin.svg)](https://www.linkedin.com/in/lucas-lobrigato-a27896127/)
+**English** · [Português](https://github.com/lobridepaula/lobridepaula/blob/main/README.pt-BR.md) · [LinkedIn](https://www.linkedin.com/in/lucas-lobrigato-a27896127/)
 
 ![Lobri de Paula — Production Engineer, Bid Manager, Defense and Aerospace](assets/banner.svg)
 
-[![Profile](assets/nav-1.svg)](#professional-profile) [![Expertise](assets/nav-2.svg)](#core-expertise) [![Technology](assets/nav-3.svg)](#technology-toolkit)  
-[![Portfolio](assets/nav-4.svg)](#selected-personal-projects) [![Approach](assets/nav-5.svg)](#working-principles) [![Contact](assets/nav-6.svg)](#connect)
+| Navigation | Sections |
+| :--- | :--- |
+| **[Profile](https://github.com/lobridepaula/lobridepaula/blob/main/README.md#professional-profile)** | **[Expertise](https://github.com/lobridepaula/lobridepaula/blob/main/README.md#core-expertise)** |
+| **[Technology](https://github.com/lobridepaula/lobridepaula/blob/main/README.md#technology-toolkit)** | **[Portfolio](https://github.com/lobridepaula/lobridepaula/blob/main/README.md#selected-personal-projects)** |
+| **[Approach](https://github.com/lobridepaula/lobridepaula/blob/main/README.md#working-principles)** | **[Contact](https://github.com/lobridepaula/lobridepaula/blob/main/README.md#connect)** |
 
 # Professional Profile
 

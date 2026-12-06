@@ -1,9 +1,12 @@
-[![English](assets/nav-english.svg)](README.md) [![Português](assets/nav-portugues.svg)](README.pt-BR.md) [![LinkedIn](assets/nav-linkedin.svg)](https://www.linkedin.com/in/lucas-lobrigato-a27896127/)
+[English](https://github.com/lobridepaula/lobridepaula/blob/main/README.md) · **Português** · [LinkedIn](https://www.linkedin.com/in/lucas-lobrigato-a27896127/)
 
 ![Lobri de Paula — Engenheiro de Produção, Bid Manager, Defesa e Aeroespacial](assets/banner.pt-BR.svg)
 
-[![Perfil](assets/nav-1.pt-BR.svg)](#perfil-profissional) [![Competências](assets/nav-2.pt-BR.svg)](#competências-centrais) [![Tecnologias](assets/nav-3.pt-BR.svg)](#ferramentas-e-tecnologias)  
-[![Portfólio](assets/nav-4.pt-BR.svg)](#projetos-pessoais-selecionados) [![Abordagem](assets/nav-5.pt-BR.svg)](#princípios-de-trabalho) [![Contato](assets/nav-6.pt-BR.svg)](#contato)
+| Navegação | Seções |
+| :--- | :--- |
+| **[Perfil](https://github.com/lobridepaula/lobridepaula/blob/main/README.pt-BR.md#perfil-profissional)** | **[Competências](https://github.com/lobridepaula/lobridepaula/blob/main/README.pt-BR.md#compet%C3%AAncias-centrais)** |
+| **[Tecnologias](https://github.com/lobridepaula/lobridepaula/blob/main/README.pt-BR.md#ferramentas-e-tecnologias)** | **[Portfólio](https://github.com/lobridepaula/lobridepaula/blob/main/README.pt-BR.md#projetos-pessoais-selecionados)** |
+| **[Abordagem](https://github.com/lobridepaula/lobridepaula/blob/main/README.pt-BR.md#princ%C3%ADpios-de-trabalho)** | **[Contato](https://github.com/lobridepaula/lobridepaula/blob/main/README.pt-BR.md#contato)** |
 
 # Perfil Profissional
 
