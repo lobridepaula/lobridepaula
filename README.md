@@ -2,11 +2,9 @@
 
 ![Lobri de Paula — Production Engineer, Bid Manager, Defense and Aerospace](assets/banner.svg)
 
-| | |
-| :---: | :---: |
-| [![Profile](assets/nav-1.svg)](https://github.com/lobridepaula/lobridepaula/blob/main/README.md#professional-profile) | [![Expertise](assets/nav-2.svg)](https://github.com/lobridepaula/lobridepaula/blob/main/README.md#core-expertise) |
-| [![Technology](assets/nav-3.svg)](https://github.com/lobridepaula/lobridepaula/blob/main/README.md#technology-toolkit) | [![Portfolio](assets/nav-4.svg)](https://github.com/lobridepaula/lobridepaula/blob/main/README.md#selected-personal-projects) |
-| [![Approach](assets/nav-5.svg)](https://github.com/lobridepaula/lobridepaula/blob/main/README.md#working-principles) | [![Contact](assets/nav-6.svg)](https://github.com/lobridepaula/lobridepaula/blob/main/README.md#connect) |
+[![Profile](assets/nav-1.svg)](https://github.com/lobridepaula/lobridepaula/blob/main/README.md#professional-profile) [![Expertise](assets/nav-2.svg)](https://github.com/lobridepaula/lobridepaula/blob/main/README.md#core-expertise)  
+[![Technology](assets/nav-3.svg)](https://github.com/lobridepaula/lobridepaula/blob/main/README.md#technology-toolkit) [![Portfolio](assets/nav-4.svg)](https://github.com/lobridepaula/lobridepaula/blob/main/README.md#selected-personal-projects)  
+[![Approach](assets/nav-5.svg)](https://github.com/lobridepaula/lobridepaula/blob/main/README.md#working-principles) [![Contact](assets/nav-6.svg)](https://github.com/lobridepaula/lobridepaula/blob/main/README.md#connect)
 
 <details>
 <summary>Alternative navigation</summary>

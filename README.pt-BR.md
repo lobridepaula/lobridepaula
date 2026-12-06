@@ -2,11 +2,9 @@
 
 ![Lobri de Paula — Engenheiro de Produção, Bid Manager, Defesa e Aeroespacial](assets/banner.pt-BR.svg)
 
-| | |
-| :---: | :---: |
-| [![Perfil](assets/nav-1.pt-BR.svg)](https://github.com/lobridepaula/lobridepaula/blob/main/README.pt-BR.md#perfil-profissional) | [![Competências](assets/nav-2.pt-BR.svg)](https://github.com/lobridepaula/lobridepaula/blob/main/README.pt-BR.md#compet%C3%AAncias-centrais) |
-| [![Tecnologias](assets/nav-3.pt-BR.svg)](https://github.com/lobridepaula/lobridepaula/blob/main/README.pt-BR.md#ferramentas-e-tecnologias) | [![Portfólio](assets/nav-4.pt-BR.svg)](https://github.com/lobridepaula/lobridepaula/blob/main/README.pt-BR.md#projetos-pessoais-selecionados) |
-| [![Abordagem](assets/nav-5.pt-BR.svg)](https://github.com/lobridepaula/lobridepaula/blob/main/README.pt-BR.md#princ%C3%ADpios-de-trabalho) | [![Contato](assets/nav-6.pt-BR.svg)](https://github.com/lobridepaula/lobridepaula/blob/main/README.pt-BR.md#contato) |
+[![Perfil](assets/nav-1.pt-BR.svg)](https://github.com/lobridepaula/lobridepaula/blob/main/README.pt-BR.md#perfil-profissional) [![Competências](assets/nav-2.pt-BR.svg)](https://github.com/lobridepaula/lobridepaula/blob/main/README.pt-BR.md#compet%C3%AAncias-centrais)  
+[![Tecnologias](assets/nav-3.pt-BR.svg)](https://github.com/lobridepaula/lobridepaula/blob/main/README.pt-BR.md#ferramentas-e-tecnologias) [![Portfólio](assets/nav-4.pt-BR.svg)](https://github.com/lobridepaula/lobridepaula/blob/main/README.pt-BR.md#projetos-pessoais-selecionados)  
+[![Abordagem](assets/nav-5.pt-BR.svg)](https://github.com/lobridepaula/lobridepaula/blob/main/README.pt-BR.md#princ%C3%ADpios-de-trabalho) [![Contato](assets/nav-6.pt-BR.svg)](https://github.com/lobridepaula/lobridepaula/blob/main/README.pt-BR.md#contato)
 
 <details>
 <summary>Navegação alternativa</summary>
