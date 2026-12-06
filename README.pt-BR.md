@@ -1,14 +1,11 @@
-<p align="center"><a href="README.md">EN · English</a> | <strong>PT · Português</strong> · <a href="https://www.linkedin.com/in/lucas-lobrigato-a27896127/">LinkedIn</a></p>
+[![English](assets/nav-english.svg)](README.md) [![Português](assets/nav-portugues.svg)](README.pt-BR.md) [![LinkedIn](assets/nav-linkedin.svg)](https://www.linkedin.com/in/lucas-lobrigato-a27896127/)
 
 ![Lobri de Paula — Engenheiro de Produção, Bid Manager, Defesa e Aeroespacial](assets/banner.pt-BR.svg)
 
-# Lobri de Paula
+[![Perfil](assets/nav-1.pt-BR.svg)](#perfil-profissional) [![Competências](assets/nav-2.pt-BR.svg)](#competências-centrais) [![Tecnologias](assets/nav-3.pt-BR.svg)](#ferramentas-e-tecnologias)  
+[![Portfólio](assets/nav-4.pt-BR.svg)](#projetos-pessoais-selecionados) [![Abordagem](assets/nav-5.pt-BR.svg)](#princípios-de-trabalho) [![Contato](assets/nav-6.pt-BR.svg)](#contato)
 
-**Engenharia · Gestão · Tecnologia Aplicada**
-
-[Perfil Profissional](#perfil-profissional) · [Competências](#competências-centrais) · [Tecnologias](#ferramentas-e-tecnologias) · [Portfólio](#projetos-pessoais-selecionados) · [Abordagem](#princípios-de-trabalho) · [Contato](#contato)
-
-## Perfil Profissional
+# Perfil Profissional
 
 Sou engenheiro de produção brasileiro, com formação voltada à cadeia de suprimentos e trajetória em gestão de propostas, compras, desempenho de fornecedores, garantia da qualidade e gestão de projetos. Atualmente atuo como Bid Manager na Thales, no setor de defesa e aeroespacial, com foco em sistemas de gerenciamento e vigilância do tráfego aéreo.
 

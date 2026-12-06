@@ -1,14 +1,11 @@
-<p align="center"><strong>EN · English</strong> | <a href="README.pt-BR.md">PT · Português</a> · <a href="https://www.linkedin.com/in/lucas-lobrigato-a27896127/">LinkedIn</a></p>
+[![English](assets/nav-english.svg)](README.md) [![Português](assets/nav-portugues.svg)](README.pt-BR.md) [![LinkedIn](assets/nav-linkedin.svg)](https://www.linkedin.com/in/lucas-lobrigato-a27896127/)
 
 ![Lobri de Paula — Production Engineer, Bid Manager, Defense and Aerospace](assets/banner.svg)
 
-# Lobri de Paula
+[![Profile](assets/nav-1.svg)](#professional-profile) [![Expertise](assets/nav-2.svg)](#core-expertise) [![Technology](assets/nav-3.svg)](#technology-toolkit)  
+[![Portfolio](assets/nav-4.svg)](#selected-personal-projects) [![Approach](assets/nav-5.svg)](#working-principles) [![Contact](assets/nav-6.svg)](#connect)
 
-**Engineering · Management · Applied Technology**
-
-[Professional Profile](#professional-profile) · [Expertise](#core-expertise) · [Technology](#technology-toolkit) · [Portfolio](#selected-personal-projects) · [Approach](#working-principles) · [Contact](#connect)
-
-## Professional Profile
+# Professional Profile
 
 I am a Brazilian Production Engineer with a background in supply chain and a career spanning bid and proposal management, procurement, supplier performance, quality assurance and project management. I currently work as a Bid Manager at Thales in the defense and aerospace sector, focusing on air traffic management and surveillance systems.
 
