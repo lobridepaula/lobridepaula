@@ -1,6 +1,6 @@
 [![English](assets/nav-english.svg)](https://github.com/lobridepaula/lobridepaula/blob/main/README.md) [![Português](assets/nav-portugues.svg)](https://github.com/lobridepaula/lobridepaula/blob/main/README.pt-BR.md) [![LinkedIn](assets/nav-linkedin.svg)](https://www.linkedin.com/in/lucas-lobrigato-a27896127/)
 
-![Lobri de Paula — Production Engineer, Bid Manager, Defense and Aerospace](assets/banner.svg)
+![Lobri de Paula — Production Engineer, Bid Manager, Defense & Aerospace](assets/banner.svg)
 
 [![Profile](assets/nav-1.svg)](https://github.com/lobridepaula/lobridepaula/blob/main/README.md#professional-profile) [![Expertise](assets/nav-2.svg)](https://github.com/lobridepaula/lobridepaula/blob/main/README.md#core-expertise)  
 [![Technology](assets/nav-3.svg)](https://github.com/lobridepaula/lobridepaula/blob/main/README.md#technology-toolkit) [![Portfolio](assets/nav-4.svg)](https://github.com/lobridepaula/lobridepaula/blob/main/README.md#selected-personal-projects)  
@@ -15,11 +15,11 @@
 
 # Professional Profile
 
-I am a Brazilian Production Engineer with a background in supply chain and a career spanning bid and proposal management, procurement, supplier performance, quality assurance and project management. I currently work as a Bid Manager at Thales in the defense and aerospace sector, focusing on air traffic management and surveillance systems.
+I am a Production Engineer and Bid Manager with professional experience across Bid & Proposal Management, Supply Chain, Procurement, Supplier Performance, Quality Assurance and Project Management. I currently work at Thales in Defense & Aerospace, focusing on Air Traffic Management and Surveillance Systems.
 
-My professional interests converge on complex decision-making, operational efficiency and the application of technology to engineering and management. I use data, business intelligence, programming and AI-assisted workflows to explore practical ways of improving processes, structuring information and supporting decisions.
+My interests lie at the intersection of Engineering, Management and Technology, particularly in applying data analytics, process modeling, automation and artificial intelligence to complex operational and business challenges.
 
-I am pursuing an MBA in Project Management at USP/Esalq (2025–2027), with academic emphasis on planning, risk and cost management, quality and traditional and agile project approaches. Outside my professional role, I develop personal software, automation and simulation projects and volunteer in vocational education.
+I am pursuing an MBA in Project Management at USP/Esalq (2025–2027). Through independent personal projects, I explore analytical tools, software applications, agent-based workflows and simulations, emphasizing practical problem-solving, reproducibility and evidence-based validation. I also volunteer in vocational education.
 
 ## Core Expertise
 
@@ -49,11 +49,13 @@ Engineering and management provide complementary perspectives, brought together 
 
 ## Technology Toolkit
 
-Tools and technologies I work with, organized by domain.
+Tools and technologies I work with, organized by domain. These are working tools, not certifications or claims of equal proficiency.
 
 ### Engineering & Analytics
 
 ![Excel, Visual Basic for Applications (VBA), Power Query, Power BI, Visio](assets/toolkit-analytics.svg)
+
+Excel · Visual Basic for Applications (VBA) · Power Query · Power BI · Visio
 
 Spreadsheet modeling and automation, data transformation, dashboards, business intelligence and process documentation.
 
@@ -61,17 +63,23 @@ Spreadsheet modeling and automation, data transformation, dashboards, business i
 
 ![TypeScript, JavaScript, Python, M Language](assets/toolkit.svg)
 
+TypeScript · JavaScript · Python · M Language
+
 Application development, scripting, data analysis and query transformation.
 
 ### Artificial Intelligence
 
 ![ChatGPT, Claude, Codex, Claude Code, Gemini](assets/toolkit-ai.svg)
 
+ChatGPT · Claude · Codex · Claude Code · Gemini
+
 AI-assisted research, analysis, software development, workflow automation and specialized agent systems.
 
 ### Development Platforms
 
 ![GitHub, Vercel, Supabase, Unity, Unreal Engine](assets/toolkit-platforms.svg)
+
+GitHub · Vercel · Supabase · Unity · Unreal Engine
 
 Version control, collaborative development, web deployment, data services, application backends and game development.
 
@@ -114,7 +122,7 @@ Define, analyze, model, implement and validate. If the outcome is not verified, 
 
 ## Connect
 
-[LinkedIn — Lobri de Paula](https://www.linkedin.com/in/lucas-lobrigato-a27896127/) · [Public GitHub repositories](https://github.com/lobridepaula?tab=repositories) · [GitHub activity](https://github.com/lobridepaula)
+[LinkedIn — Lucas Lobrigato](https://www.linkedin.com/in/lucas-lobrigato-a27896127/) · [Public GitHub repositories](https://github.com/lobridepaula?tab=repositories) · [GitHub activity](https://github.com/lobridepaula)
 
 For further career details, see my [public LinkedIn profile](https://www.linkedin.com/in/lucas-lobrigato-a27896127/).
 
