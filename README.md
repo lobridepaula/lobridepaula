@@ -1,12 +1,19 @@
-**English** · [Português](https://github.com/lobridepaula/lobridepaula/blob/main/README.pt-BR.md) · [LinkedIn](https://www.linkedin.com/in/lucas-lobrigato-a27896127/)
+[![English](assets/nav-english.svg)](https://github.com/lobridepaula/lobridepaula/blob/main/README.md) [![Português](assets/nav-portugues.svg)](https://github.com/lobridepaula/lobridepaula/blob/main/README.pt-BR.md) [![LinkedIn](assets/nav-linkedin.svg)](https://www.linkedin.com/in/lucas-lobrigato-a27896127/)
 
 ![Lobri de Paula — Production Engineer, Bid Manager, Defense and Aerospace](assets/banner.svg)
 
-| Navigation | Sections |
-| :--- | :--- |
-| **[Profile](https://github.com/lobridepaula/lobridepaula/blob/main/README.md#professional-profile)** | **[Expertise](https://github.com/lobridepaula/lobridepaula/blob/main/README.md#core-expertise)** |
-| **[Technology](https://github.com/lobridepaula/lobridepaula/blob/main/README.md#technology-toolkit)** | **[Portfolio](https://github.com/lobridepaula/lobridepaula/blob/main/README.md#selected-personal-projects)** |
-| **[Approach](https://github.com/lobridepaula/lobridepaula/blob/main/README.md#working-principles)** | **[Contact](https://github.com/lobridepaula/lobridepaula/blob/main/README.md#connect)** |
+| | |
+| :---: | :---: |
+| [![Profile](assets/nav-1.svg)](https://github.com/lobridepaula/lobridepaula/blob/main/README.md#professional-profile) | [![Expertise](assets/nav-2.svg)](https://github.com/lobridepaula/lobridepaula/blob/main/README.md#core-expertise) |
+| [![Technology](assets/nav-3.svg)](https://github.com/lobridepaula/lobridepaula/blob/main/README.md#technology-toolkit) | [![Portfolio](assets/nav-4.svg)](https://github.com/lobridepaula/lobridepaula/blob/main/README.md#selected-personal-projects) |
+| [![Approach](assets/nav-5.svg)](https://github.com/lobridepaula/lobridepaula/blob/main/README.md#working-principles) | [![Contact](assets/nav-6.svg)](https://github.com/lobridepaula/lobridepaula/blob/main/README.md#connect) |
+
+<details>
+<summary>Alternative navigation</summary>
+
+[English](https://github.com/lobridepaula/lobridepaula/blob/main/README.md) · [Português](https://github.com/lobridepaula/lobridepaula/blob/main/README.pt-BR.md) · [LinkedIn](https://www.linkedin.com/in/lucas-lobrigato-a27896127/) · [Profile](https://github.com/lobridepaula/lobridepaula/blob/main/README.md#professional-profile) · [Expertise](https://github.com/lobridepaula/lobridepaula/blob/main/README.md#core-expertise) · [Technology](https://github.com/lobridepaula/lobridepaula/blob/main/README.md#technology-toolkit) · [Portfolio](https://github.com/lobridepaula/lobridepaula/blob/main/README.md#selected-personal-projects) · [Approach](https://github.com/lobridepaula/lobridepaula/blob/main/README.md#working-principles) · [Contact](https://github.com/lobridepaula/lobridepaula/blob/main/README.md#connect)
+
+</details>
 
 # Professional Profile
 
