@@ -15,11 +15,13 @@
 
 # Perfil Profissional
 
-Sou engenheiro de produção brasileiro, com formação voltada à cadeia de suprimentos e trajetória em gestão de propostas, compras, desempenho de fornecedores, garantia da qualidade e gestão de projetos. Atualmente atuo como Bid Manager na Thales, no setor de defesa e aeroespacial, com foco em sistemas de gerenciamento e vigilância do tráfego aéreo.
+Sou Engenheiro de Produção e atuo como Bid Manager na Thales, no setor de Defesa e Aeroespacial, com foco em sistemas de gerenciamento e vigilância do tráfego aéreo.
 
-Meus interesses profissionais convergem para a tomada de decisões complexas, a eficiência operacional e a aplicação de tecnologia à engenharia e à gestão. Utilizo dados, inteligência de negócios, programação e fluxos assistidos por IA para explorar formas práticas de melhorar processos, estruturar informações e apoiar decisões.
+Minha trajetória profissional abrange gestão de propostas, Supply Chain, compras, desempenho de fornecedores, garantia da qualidade e gestão de projetos, proporcionando uma visão multidisciplinar dos desafios técnicos e comerciais das organizações.
 
-Curso MBA em Gestão de Projetos na USP/Esalq (2025–2027), com ênfase acadêmica em planejamento, gestão de riscos e custos, qualidade e abordagens tradicionais e ágeis de projetos. Fora da atuação profissional, desenvolvo projetos pessoais de software, automação e simulação e atuo como voluntário na educação profissional.
+Atualmente, curso MBA em Gestão de Projetos pela USP/Esalq (2025–2027) e busco aprofundar a integração entre Engenharia, Gestão e Tecnologia, com especial interesse em análise de dados, automação de processos, desenvolvimento de software e inteligência artificial.
+
+Paralelamente à minha atuação profissional, desenvolvo projetos pessoais voltados à modelagem de sistemas, simulação, análise e automação, explorando soluções práticas e orientadas a resultados. Também atuo como voluntário na educação profissional.
 
 ## Competências Centrais
 
@@ -49,11 +51,13 @@ Engenharia e gestão oferecem perspectivas complementares, integradas por meio d
 
 ## Ferramentas e Tecnologias
 
-Ferramentas e tecnologias que utilizo, organizadas por domínio.
+Ferramentas e tecnologias que utilizo, organizadas por domínio. São ferramentas de trabalho, não certificações ou alegações de domínio equivalente.
 
 ### Engenharia e Análise de Dados
 
 ![Excel, Visual Basic for Applications (VBA), Power Query, Power BI, Visio](assets/toolkit-analytics.svg)
+
+Excel · Visual Basic for Applications (VBA) · Power Query · Power BI · Visio
 
 Modelagem e automação de planilhas, transformação de dados, dashboards, inteligência de negócios e documentação de processos.
 
@@ -61,17 +65,23 @@ Modelagem e automação de planilhas, transformação de dados, dashboards, inte
 
 ![TypeScript, JavaScript, Python, M Language](assets/toolkit.svg)
 
+TypeScript · JavaScript · Python · M Language
+
 Desenvolvimento de aplicações, scripts, análise de dados e transformação de consultas.
 
 ### Inteligência Artificial
 
 ![ChatGPT, Claude, Codex, Claude Code, Gemini](assets/toolkit-ai.svg)
 
+ChatGPT · Claude · Codex · Claude Code · Gemini
+
 Pesquisa, análise e desenvolvimento assistidos por IA, automação de fluxos e sistemas de agentes especializados.
 
 ### Plataformas de Desenvolvimento
 
 ![GitHub, Vercel, Supabase, Unity, Unreal Engine](assets/toolkit-platforms.svg)
+
+GitHub · Vercel · Supabase · Unity · Unreal Engine
 
 Controle de versão, desenvolvimento colaborativo, publicação de aplicações web, serviços de dados, backends de aplicações e desenvolvimento de jogos.
 
@@ -114,7 +124,7 @@ Definir, analisar, modelar, implementar e validar. Se o resultado não estiver v
 
 ## Contato
 
-[LinkedIn — Lobri de Paula](https://www.linkedin.com/in/lucas-lobrigato-a27896127/) · [Repositórios públicos no GitHub](https://github.com/lobridepaula?tab=repositories) · [Atividade no GitHub](https://github.com/lobridepaula)
+[LinkedIn — Lucas Lobrigato](https://www.linkedin.com/in/lucas-lobrigato-a27896127/) · [Repositórios públicos no GitHub](https://github.com/lobridepaula?tab=repositories) · [Atividade no GitHub](https://github.com/lobridepaula)
 
 Consulte meu [perfil público no LinkedIn](https://www.linkedin.com/in/lucas-lobrigato-a27896127/) para acessar mais detalhes da carreira.
 
